@@ -5,6 +5,6 @@ Here is some inspirational links from the Slack Channel
 <https://codefordc.slack.com/archives/campaign_finance/p1439424602000004>
 
 2. Influence Explorer (Deprecated)
-<http://data.influenceexplorer.com/contributions/dc/>
-[slack](https://codefordc.slack.com/archives/campaign_finance/p1439425690000008)
+*<http://data.influenceexplorer.com/contributions/dc/>
+*[slack](https://codefordc.slack.com/archives/campaign_finance/p1439425690000008)
 
